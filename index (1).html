@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f0dc">
+<title>Golden Pearl | کاتالوگ محصولات</title>
+<style>
+:root{--gold:#b58a35;--gold2:#8e6823;--ink:#49391f;--paper:#fffaf0;--panel:#fff;--line:#eadfc8;--muted:#82745d;--shadow:0 12px 35px rgba(81,58,19,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;min-height:100vh;transition:background .2s,color .2s}
+body[data-skin="rose"]{--paper:#fff1f4;--panel:#fffafb;--line:#f0d6dd;--gold:#b66c80;--gold2:#925365;--ink:#53323b}
+body[data-skin="lavender"]{--paper:#f4f1ff;--panel:#fff;--line:#ded8f1;--gold:#8272b8;--gold2:#63538f;--ink:#39324e}
+body[data-skin="sage"]{--paper:#f0f5ee;--panel:#fff;--line:#d8e3d4;--gold:#718a68;--gold2:#526b4a;--ink:#344331}
+body[data-skin="night"]{--paper:#171613;--panel:#24211c;--line:#504634;--gold:#d5ad61;--gold2:#e0bd78;--ink:#f5ead5;--muted:#c0b397;--shadow:0 12px 35px rgba(0,0,0,.2)}
+body.custom-bg{background-size:cover;background-position:center;background-attachment:fixed;background-repeat:no-repeat}
+button,input,textarea,select{font:inherit}button{cursor:pointer;border:0;border-radius:11px;background:var(--gold);color:#fff;padding:11px 16px;font-weight:700;transition:.15s}button:hover{filter:brightness(.95);transform:translateY(-1px)}button:disabled{opacity:.5;cursor:not-allowed;transform:none}.btn-secondary{background:color-mix(in srgb,var(--gold) 14%,var(--panel));color:var(--ink);border:1px solid var(--line)}.btn-danger{background:#b54b46}.btn-quiet{background:transparent;color:var(--gold2);border:1px solid var(--line)}.btn-small{padding:7px 10px;font-size:12px;border-radius:9px}
+header{padding:26px 16px 20px;text-align:center;background:linear-gradient(125deg,color-mix(in srgb,var(--paper) 92%,white),color-mix(in srgb,var(--gold) 20%,var(--paper)));border-bottom:1px solid var(--line)}.topline{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px;text-align:right}.brand-mark{width:46px;height:46px;border-radius:16px;display:grid;place-items:center;background:var(--gold);color:white;font-size:23px;box-shadow:var(--shadow)}h1{font-size:clamp(25px,4vw,36px);margin:0;color:var(--gold2);letter-spacing:.2px}header p{margin:7px 0 0;color:var(--muted);font-size:14px}.header-actions{display:flex;gap:8px;align-items:center}.wrap{width:min(1120px,calc(100% - 28px));margin:24px auto 50px}.intro{padding:24px;border-radius:22px;border:1px solid var(--line);background:var(--panel);box-shadow:var(--shadow);display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:center}.intro h2{font-size:24px;margin:0 0 8px;color:var(--gold2)}.intro p{color:var(--muted);line-height:1.9;margin:0}.searchbox{display:flex;gap:8px;margin-top:17px}.field{width:100%;min-width:0;padding:12px 13px;border:1px solid var(--line);border-radius:11px;background:var(--panel);color:var(--ink);outline:none}.field:focus{border-color:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 16%,transparent)}label{display:block;font-size:13px;font-weight:700;margin:0 0 7px;color:var(--muted)}.searchnote{font-size:12px;color:var(--muted);margin-top:9px}.hero-art{min-height:150px;border-radius:18px;background:radial-gradient(circle at 30% 30%,#fff9 0 4%,transparent 5%),linear-gradient(135deg,color-mix(in srgb,var(--gold) 28%,var(--paper)),color-mix(in srgb,var(--gold) 8%,var(--panel)));display:grid;place-items:center;font-size:75px;color:var(--gold2)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:28px 2px 14px}.section-head h2{margin:0;font-size:21px;color:var(--gold2)}.section-head p{margin:5px 0 0;color:var(--muted);font-size:12px}.catalog-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:15px}.product{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);min-width:0}.product img{width:100%;height:190px;object-fit:cover;display:block;background:color-mix(in srgb,var(--gold) 9%,var(--paper))}.no-photo{height:190px;display:grid;place-items:center;background:color-mix(in srgb,var(--gold) 11%,var(--paper));color:var(--gold2);font-size:48px}.pbody{padding:14px}.phead{display:flex;justify-content:space-between;gap:8px;align-items:start}.pbody h3{font-size:17px;line-height:1.5;margin:0}.code{font:700 11px Tahoma,Arial,sans-serif;color:var(--gold2);background:color-mix(in srgb,var(--gold) 13%,var(--panel));border:1px solid var(--line);padding:6px 8px;border-radius:8px;white-space:nowrap;direction:ltr}.pdesc{font-size:13px;line-height:1.8;color:var(--muted);margin:10px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}.empty{padding:32px;text-align:center;border:1px dashed var(--line);border-radius:16px;color:var(--muted);background:var(--panel);line-height:1.9}.result-panel{margin-top:15px}.result-panel .product{max-width:620px;margin:auto}.hidden{display:none!important}.badge{font-size:11px;color:var(--muted);border:1px solid var(--line);padding:4px 7px;border-radius:20px}
+footer{text-align:center;color:var(--muted);padding:24px 15px;border-top:1px solid var(--line);font-size:12px;line-height:1.8}
+/* dialogs and manager */
+.overlay{position:fixed;inset:0;background:rgba(16,14,10,.62);z-index:30;display:grid;place-items:center;padding:16px;overflow:auto}.dialog{width:min(500px,100%);background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 24px 80px #0005}.dialog h2{margin:0 0 8px;color:var(--gold2)}.dialog p{color:var(--muted);font-size:13px;line-height:1.8}.dialog-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.manager{background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:20px;margin:20px 0}.manager-top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.manager h2{margin:0;color:var(--gold2)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.stat{border:1px solid var(--line);border-radius:14px;padding:13px;background:color-mix(in srgb,var(--gold) 6%,var(--panel))}.stat strong{display:block;font-size:22px;color:var(--gold2)}.stat span{font-size:11px;color:var(--muted)}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0}.tab{background:transparent;color:var(--muted);border:1px solid var(--line)}.tab.active{background:var(--gold);color:#fff;border-color:var(--gold)}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.formrow{margin-bottom:12px}.formrow.full{grid-column:1/-1}.hint{font-size:11px;color:var(--muted);margin-top:5px;line-height:1.7}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:13px}.table{width:100%;border-collapse:collapse;min-width:580px;font-size:13px}.table th,.table td{padding:11px;text-align:right;border-bottom:1px solid var(--line)}.table th{background:color-mix(in srgb,var(--gold) 10%,var(--panel));color:var(--gold2)}.table tr:last-child td{border-bottom:0}.table-actions{display:flex;gap:5px;flex-wrap:wrap}.preview{width:100%;max-height:160px;object-fit:contain;border-radius:10px;border:1px solid var(--line);margin-top:8px}.notice{background:color-mix(in srgb,#dfad3d 15%,var(--panel));border:1px solid color-mix(in srgb,#dfad3d 40%,var(--line));border-radius:12px;padding:12px;font-size:12px;line-height:1.8;color:var(--ink);margin:12px 0}.toast{position:fixed;bottom:20px;left:20px;z-index:60;background:#27231b;color:#fff;padding:12px 16px;border-radius:12px;box-shadow:var(--shadow);font-size:13px;max-width:min(90vw,400px)}
+@media(max-width:720px){.intro{grid-template-columns:1fr}.hero-art{min-height:100px;font-size:54px}.topline{align-items:flex-start}.header-actions{flex-direction:column;align-items:stretch}.brand-mark{width:40px;height:40px}.stats{grid-template-columns:1fr 1fr}.formgrid{grid-template-columns:1fr}.formrow.full{grid-column:auto}.searchbox{flex-direction:column}.searchbox button{width:100%}.section-head{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body data-skin="cream">
+<script id="gp-seed" type="application/json">{"products":[],"settings":{"title":"Golden Pearl","subtitle":"زیبایی ساده، درخشش ماندگار","skin":"cream","backgroundImage":"","footer":"برای دیدن هر محصول، کد اختصاصی آن را وارد کن."}}</script>
+<header>
+  <div class="topline">
+    <div class="brand"><div class="brand-mark">✧</div><div><h1 id="siteTitle">Golden Pearl</h1><p id="siteSubtitle">زیبایی ساده، درخشش ماندگار</p></div></div>
+    <div class="header-actions"><button class="btn-secondary btn-small" id="adminOpen">ورود مدیر</button></div>
+  </div>
+</header>
+<main class="wrap" id="publicArea">
+  <section class="intro">
+    <div>
+      <h2>کد محصول را وارد کن</h2>
+      <p>هر محصول یک کد اختصاصی دارد. کد روی برچسب یا معرفی محصول را وارد کن تا مشخصات همان محصول نمایش داده شود.</p>
+      <div class="searchbox"><input class="field" id="codeSearch" autocomplete="off" placeholder="مثلاً GP-A1B2C3" aria-label="کد محصول"><button id="searchCode">نمایش محصول</button></div>
+      <div class="searchnote" id="searchNote">برای دیدن همه محصولات، فهرست پایین صفحه را بررسی کن.</div>
+    </div>
+    <div class="hero-art" aria-hidden="true">❖</div>
+  </section>
+  <section id="resultSection" class="result-panel hidden"><div class="section-head"><div><h2>نتیجه جست‌وجو</h2><p>محصول مطابق کد واردشده</p></div><button class="btn-quiet btn-small" id="clearSearch">پاک‌کردن جست‌وجو</button></div><div id="resultContent"></div></section>
+  <section>
+    <div class="section-head"><div><h2>فهرست محصولات</h2><p>محصولات فعال و قابل مشاهده</p></div><div class="catalog-tools"><input class="field" id="catalogFilter" style="width:min(260px,70vw)" placeholder="جست‌وجوی نام یا کد"></div></div>
+    <div id="catalogGrid" class="grid"></div>
+  </section>
+</main>
+<section class="wrap hidden" id="managerArea">
+  <div class="manager">
+    <div class="manager-top"><div><h2>پنل مدیریت Golden Pearl</h2><div class="hint">مدیریت محصولات، کدها و ظاهر صفحه عمومی</div></div><div class="catalog-tools"><button class="btn-secondary btn-small" id="backPublic">نمایش صفحه مشتری</button><button class="btn-danger btn-small" id="logout">خروج مدیر</button></div></div>
+    <div class="stats"><div class="stat"><strong id="statAll">۰</strong><span>همه محصولات</span></div><div class="stat"><strong id="statVisible">۰</strong><span>محصولات قابل مشاهده</span></div><div class="stat"><strong id="statHidden">۰</strong><span>محصولات مخفی</span></div></div>
+    <div class="notice">برای افزودن محصول، نام و توضیحات را وارد کن. کد اختصاصی به‌صورت خودکار ساخته می‌شود. برای اینکه تغییرات روی دستگاه مشتری‌ها هم دیده شود، پس از ذخیره از دکمه «ساخت نسخه عمومی برای انتشار» استفاده کن.</div>
+    <div class="tabs"><button class="tab active" data-tab="productsTab">مدیریت محصولات</button><button class="tab" data-tab="appearanceTab">ظاهر سایت</button><button class="tab" data-tab="publishTab">انتشار و پشتیبان</button></div>
+    <div id="productsTab">
+      <h3 id="formTitle">افزودن محصول جدید</h3>
+      <input type="hidden" id="editId">
+      <div class="formgrid">
+        <div class="formrow"><label for="pName">نام محصول *</label><input class="field" id="pName" maxlength="80" placeholder="مثلاً دستبند مرواریدی"></div>
+        <div class="formrow"><label for="pCategory">دسته‌بندی</label><input class="field" id="pCategory" maxlength="50" placeholder="مثلاً دستبند"></div>
+        <div class="formrow full"><label for="pDescription">توضیحات محصول</label><textarea class="field" id="pDescription" rows="3" maxlength="700" placeholder="ویژگی‌ها و توضیحات محصول"></textarea></div>
+        <div class="formrow"><label for="pPrice">قیمت (اختیاری)</label><input class="field" id="pPrice" maxlength="40" placeholder="مثلاً ۱۵۰٬۰۰۰ تومان"></div>
+        <div class="formrow"><label for="pImage">عکس محصول (اختیاری)</label><input class="field" id="pImage" type="file" accept="image/png,image/jpeg,image/webp"><div class="hint">عکس بهتر است کمتر از ۱ مگابایت باشد.</div><img id="imagePreview" class="preview hidden" alt="پیش‌نمایش عکس"></div>
+      </div>
+      <div class="dialog-actions"><button id="saveProduct">ثبت محصول و ساخت کد</button><button class="btn-secondary hidden" id="cancelEdit">لغو ویرایش</button></div>
+      <div class="section-head"><div><h2>محصولات ثبت‌شده</h2><p>کد اختصاصی، وضعیت نمایش و مدیریت هر محصول</p></div><input class="field" id="adminFilter" style="width:min(240px,65vw)" placeholder="جست‌وجوی محصول"></div>
+      <div class="tablewrap"><table class="table"><thead><tr><th>کد</th><th>نام محصول</th><th>وضعیت</th><th>عملیات</th></tr></thead><tbody id="adminRows"></tbody></table></div>
+      <div id="adminEmpty" class="empty hidden">هنوز محصولی اضافه نشده است.</div>
+    </div>
+    <div id="appearanceTab" class="hidden">
+      <h3>تنظیمات ظاهر عمومی</h3>
+      <div class="formgrid">
+        <div class="formrow"><label for="settingTitle">نام سایت</label><input class="field" id="settingTitle" maxlength="50"></div>
+        <div class="formrow"><label for="settingSubtitle">متن زیر نام سایت</label><input class="field" id="settingSubtitle" maxlength="100"></div>
+        <div class="formrow"><label for="settingSkin">رنگ پس‌زمینه</label><select class="field" id="settingSkin"><option value="cream">کِرِمی و طلایی</option><option value="rose">صورتی ملایم</option><option value="lavender">یاسی</option><option value="sage">سبز ملایم</option><option value="night">تیره و طلایی</option></select></div>
+        <div class="formrow"><label for="settingBg">عکس پس‌زمینه دلخواه</label><input class="field" id="settingBg" type="file" accept="image/png,image/jpeg,image/webp"><div class="hint">برای حذف عکس و بازگشت به رنگ ساده، دکمه پاک‌کردن را بزن.</div></div>
+        <div class="formrow full"><label for="settingFooter">متن پایین سایت</label><input class="field" id="settingFooter" maxlength="150"></div>
+      </div>
+      <div class="dialog-actions"><button id="saveSettings">ذخیره تنظیمات</button><button class="btn-secondary" id="clearBg">پاک‌کردن عکس پس‌زمینه</button></div>
+      <img id="bgPreview" class="preview hidden" alt="پیش‌نمایش پس‌زمینه">
+    </div>
+    <div id="publishTab" class="hidden">
+      <h3>انتشار نسخه به‌روز برای همه</h3>
+      <p class="hint">این سایت روی میزبانی رایگان استاتیک کار می‌کند. تغییرات مدیر ابتدا در همین مرورگر ذخیره می‌شود. با ساخت نسخه عمومی، یک فایل HTML تازه دانلود می‌کنی که محصولات و ظاهر جدید داخل آن قرار دارد؛ سپس همان فایل را دوباره روی میزبان منتشر کن تا همه مشتری‌ها نسخه جدید را ببینند.</p>
+      <div class="notice">بدون سرور یا پایگاه‌داده آنلاین، تغییرات بین دستگاه‌ها خودکار همگام نمی‌شود. بعد از هر تغییر، نسخه عمومی را دوباره منتشر کن.</div>
+      <div class="dialog-actions"><button id="publishSite">ساخت نسخه عمومی برای انتشار</button><button class="btn-secondary" id="backupData">دانلود پشتیبان اطلاعات</button><label class="btn-secondary" style="display:inline-flex;align-items:center;cursor:pointer">بازیابی پشتیبان<input id="restoreData" type="file" accept="application/json" hidden></label></div>
+      <p class="hint">پس از دانلود فایل HTML، نام آن را index.html بگذار و در ZIP قرار بده یا همان فایل را طبق روش میزبانت منتشر کن.</p>
+      <div class="notice"><strong>درباره رمز مدیر:</strong> در این نسخه استاتیک، رمز در کد صفحه قرار می‌گیرد و کاربر فنی می‌تواند آن را پیدا کند. این قفل برای جداسازی ساده مدیر و مشتری است، نه حفاظت امنیتی واقعی.</div>
+    </div>
+  </div>
+</section>
+<footer id="siteFooter">برای دیدن هر محصول، کد اختصاصی آن را وارد کن.</footer>
+<div id="loginOverlay" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+  <div class="dialog"><h2 id="loginTitle">ورود مدیر</h2><p>رمز مدیر را وارد کن. مشتری‌ها برای دیدن محصولات نیازی به ورود ندارند.</p><label for="adminCode">رمز مدیر</label><input class="field" id="adminCode" type="password" inputmode="numeric" autocomplete="off" placeholder="رمز مدیر"><div id="loginError" class="hint" style="color:#c34b43"></div><div class="dialog-actions"><button id="loginSubmit">ورود به پنل</button><button class="btn-secondary" id="loginCancel">انصراف</button></div></div>
+</div>
+<div id="toast" class="toast hidden" role="status"></div>
+<script>
+'use strict';
+// رمز پیش‌فرض مدیر برای نسخه نمایشی؛ پیش از انتشار می‌توانی آن را در این خط عوض کنی.
+const ADMIN_CODE = '3992';
+const STORAGE_KEY = 'goldenPearl_static_v3';
+const seed = JSON.parse(document.getElementById('gp-seed').textContent || '{}');
+const deepCopy = value => JSON.parse(JSON.stringify(value));
+let data;
+try { const saved = localStorage.getItem(STORAGE_KEY); data = saved ? JSON.parse(saved) : deepCopy(seed); }
+catch { data = deepCopy(seed); }
+if (!Array.isArray(data.products)) data.products = [];
+if (!data.settings) data.settings = deepCopy(seed.settings || {});
+let editingImage = '';
+let currentEdit = null;
+const $ = id => document.getElementById(id);
+const fa = n => Number(n || 0).toLocaleString('fa-IR');
+const cleanCode = value => String(value || '').trim().toUpperCase().replace(/\s+/g, '');
+const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+function saveData(){ try { localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); } catch { toast('فضای ذخیره مرورگر پر شده است؛ عکس کوچک‌تری انتخاب کن.'); } }
+function toast(message){ const box=$('toast'); box.textContent=message; box.classList.remove('hidden'); clearTimeout(toast.timer); toast.timer=setTimeout(()=>box.classList.add('hidden'),3000); }
+function applySettings(){
+ const s=data.settings;
+ document.body.dataset.skin = ['cream','rose','lavender','sage','night'].includes(s.skin) ? s.skin : 'cream';
+ document.body.classList.toggle('custom-bg', !!s.backgroundImage);
+ document.body.style.backgroundImage = s.backgroundImage ? `linear-gradient(#ffffff20,#ffffff20),url("${s.backgroundImage}")` : '';
+ $('siteTitle').textContent=s.title || 'Golden Pearl'; $('siteSubtitle').textContent=s.subtitle || '';
+ $('siteFooter').textContent=s.footer || '';
+ document.title=(s.title || 'Golden Pearl')+' | کاتالوگ محصولات';
+}
+function makeCode(){ let code; do { const chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let part=''; for(let i=0;i<6;i++) part+=chars[Math.floor(Math.random()*chars.length)]; code='GP-'+part; } while(data.products.some(p=>cleanCode(p.code)===code)); return code; }
+function productCard(p){
+ return `<article class="product">${p.image?`<img src="${p.image}" alt="${escapeHtml(p.name)}" loading="lazy">`:`<div class="no-photo">✧</div>`}<div class="pbody"><div class="phead"><h3>${escapeHtml(p.name)}</h3><span class="code">${escapeHtml(p.code)}</span></div>${p.category?`<div class="hint">${escapeHtml(p.category)}</div>`:''}${p.description?`<p class="pdesc">${escapeHtml(p.description)}</p>`:''}${p.price?`<p class="pdesc"><strong>${escapeHtml(p.price)}</strong></p>`:''}</div></article>`;
+}
+function activeProducts(){ return data.products.filter(p=>p.visible!==false); }
+function renderCatalog(){
+ const q=$('catalogFilter').value.trim().toLocaleLowerCase();
+ const items=activeProducts().filter(p=>!q || [p.name,p.code,p.category,p.description].some(v=>String(v||'').toLocaleLowerCase().includes(q)));
+ $('catalogGrid').innerHTML=items.length?items.map(productCard).join(''):`<div class="empty" style="grid-column:1/-1">${activeProducts().length?'محصولی با این جست‌وجو پیدا نشد.':'هنوز محصولی برای نمایش ثبت نشده است.'}</div>`;
+}
+function showCodeResult(){
+ const code=cleanCode($('codeSearch').value);
+ if(!code){toast('ابتدا کد محصول را وارد کن.');return;}
+ const item=activeProducts().find(p=>cleanCode(p.code)===code);
+ $('resultSection').classList.remove('hidden');
+ $('resultContent').innerHTML=item?productCard(item):'<div class="empty">محصولی با این کد پیدا نشد. کد را دوباره بررسی کن.</div>';
+ $('resultSection').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function renderAdmin(){
+ $('statAll').textContent=fa(data.products.length); $('statVisible').textContent=fa(activeProducts().length); $('statHidden').textContent=fa(data.products.length-activeProducts().length);
+ const q=$('adminFilter').value.trim().toLocaleLowerCase();
+ const rows=data.products.filter(p=>[p.name,p.code,p.category].some(v=>String(v||'').toLocaleLowerCase().includes(q)));
+ $('adminRows').innerHTML=rows.map(p=>`<tr><td><span class="code">${escapeHtml(p.code)}</span></td><td>${escapeHtml(p.name)}</td><td>${p.visible===false?'مخفی':'قابل مشاهده'}</td><td><div class="table-actions"><button class="btn-secondary btn-small" data-action="copy" data-id="${escapeHtml(p.id)}">کپی کد</button><button class="btn-secondary btn-small" data-action="edit" data-id="${escapeHtml(p.id)}">ویرایش</button><button class="btn-quiet btn-small" data-action="toggle" data-id="${escapeHtml(p.id)}">${p.visible===false?'نمایش':'مخفی‌کردن'}</button><button class="btn-danger btn-small" data-action="delete" data-id="${escapeHtml(p.id)}">حذف</button></div></td></tr>`).join('');
+ $('adminEmpty').classList.toggle('hidden',rows.length>0);
+}
+function resetProductForm(){currentEdit=null;editingImage='';$('editId').value='';$('pName').value='';$('pCategory').value='';$('pDescription').value='';$('pPrice').value='';$('pImage').value='';$('imagePreview').src='';$('imagePreview').classList.add('hidden');$('formTitle').textContent='افزودن محصول جدید';$('saveProduct').textContent='ثبت محصول و ساخت کد';$('cancelEdit').classList.add('hidden');}
+function beginEdit(id){const p=data.products.find(x=>x.id===id);if(!p)return;currentEdit=id;editingImage=p.image||'';$('editId').value=id;$('pName').value=p.name||'';$('pCategory').value=p.category||'';$('pDescription').value=p.description||'';$('pPrice').value=p.price||'';$('pImage').value='';$('formTitle').textContent='ویرایش محصول — '+p.code;$('saveProduct').textContent='ذخیره تغییرات';$('cancelEdit').classList.remove('hidden');if(editingImage){$('imagePreview').src=editingImage;$('imagePreview').classList.remove('hidden');}else $('imagePreview').classList.add('hidden');$('pName').focus();window.scrollTo({top:$('productsTab').getBoundingClientRect().top+window.scrollY-10,behavior:'smooth'});}
+function readImage(file,maxBytes=1100000){return new Promise((resolve,reject)=>{if(!file){resolve('');return;}if(!/^image\/(png|jpeg|webp)$/.test(file.type)){reject(new Error('فرمت عکس باید PNG، JPG یا WEBP باشد.'));return;}if(file.size>maxBytes){reject(new Error('حجم عکس زیاد است؛ عکسی کمتر از ۱ مگابایت انتخاب کن.'));return;}const reader=new FileReader();reader.onload=()=>resolve(String(reader.result));reader.onerror=()=>reject(new Error('خواندن عکس ممکن نشد.'));reader.readAsDataURL(file);});}
+$('adminOpen').addEventListener('click',()=>{$('loginOverlay').classList.remove('hidden');$('adminCode').value='';$('loginError').textContent='';$('adminCode').focus();});
+$('loginCancel').addEventListener('click',()=>$('loginOverlay').classList.add('hidden'));
+function login(){const entered=$('adminCode').value.trim();if(entered===ADMIN_CODE){$('loginOverlay').classList.add('hidden');$('publicArea').classList.add('hidden');$('managerArea').classList.remove('hidden');renderAdmin();loadSettingsForm();toast('ورود مدیر انجام شد.');}else{$('loginError').textContent='رمز درست نیست. برای بازگشت، پنجره را ببند.';}}
+$('loginSubmit').addEventListener('click',login);$('adminCode').addEventListener('keydown',e=>{if(e.key==='Enter')login();});
+$('logout').addEventListener('click',()=>{$('managerArea').classList.add('hidden');$('publicArea').classList.remove('hidden');toast('از پنل مدیریت خارج شدی.');});$('backPublic').addEventListener('click',()=>$('managerArea').classList.add('hidden')||$('publicArea').classList.remove('hidden'));
+$('searchCode').addEventListener('click',showCodeResult);$('codeSearch').addEventListener('keydown',e=>{if(e.key==='Enter')showCodeResult();});$('clearSearch').addEventListener('click',()=>{$('codeSearch').value='';$('resultSection').classList.add('hidden');});$('catalogFilter').addEventListener('input',renderCatalog);
+$('pImage').addEventListener('change',async e=>{try{const value=await readImage(e.target.files[0]);if(value){editingImage=value;$('imagePreview').src=value;$('imagePreview').classList.remove('hidden');}}catch(err){toast(err.message);e.target.value='';}});
+$('saveProduct').addEventListener('click',async()=>{
+ const name=$('pName').value.trim();if(!name){toast('نام محصول را وارد کن.');$('pName').focus();return;}
+ try{if($('pImage').files[0]) editingImage=await readImage($('pImage').files[0]);}catch(err){toast(err.message);return;}
+ if(currentEdit){const p=data.products.find(x=>x.id===currentEdit);if(!p)return;p.name=name;p.category=$('pCategory').value.trim();p.description=$('pDescription').value.trim();p.price=$('pPrice').value.trim();p.image=editingImage;toast('تغییرات محصول ذخیره شد.');}
+ else {const id=(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random().toString(16).slice(2));const code=makeCode();data.products.unshift({id,code,name,category:$('pCategory').value.trim(),description:$('pDescription').value.trim(),price:$('pPrice').value.trim(),image:editingImage,visible:true,createdAt:new Date().toISOString()});toast('محصول ثبت شد. کد آن: '+code);}
+ saveData();resetProductForm();renderAdmin();renderCatalog();
+});
+$('cancelEdit').addEventListener('click',resetProductForm);$('adminFilter').addEventListener('input',renderAdmin);
+$('adminRows').addEventListener('click',async e=>{const b=e.target.closest('button[data-action]');if(!b)return;const p=data.products.find(x=>x.id===b.dataset.id);if(!p)return;const action=b.dataset.action;
+ if(action==='copy'){try{await navigator.clipboard.writeText(p.code);toast('کد محصول کپی شد: '+p.code);}catch{toast('کد محصول: '+p.code);}}
+ if(action==='edit')beginEdit(p.id);
+ if(action==='toggle'){p.visible=p.visible===false;saveData();renderAdmin();renderCatalog();toast(p.visible?'محصول برای مشتری‌ها نمایش داده می‌شود.':'محصول مخفی شد.');}
+ if(action==='delete'&&confirm('محصول «'+p.name+'» حذف شود؟')){data.products=data.products.filter(x=>x.id!==p.id);saveData();renderAdmin();renderCatalog();toast('محصول حذف شد.');}
+});
+function loadSettingsForm(){const s=data.settings;$('settingTitle').value=s.title||'';$('settingSubtitle').value=s.subtitle||'';$('settingSkin').value=s.skin||'cream';$('settingFooter').value=s.footer||'';$('bgPreview').classList.toggle('hidden',!s.backgroundImage);if(s.backgroundImage)$('bgPreview').src=s.backgroundImage;}
+$('settingBg').addEventListener('change',async e=>{try{const v=await readImage(e.target.files[0],1500000);if(v){data.settings.backgroundImage=v;$('bgPreview').src=v;$('bgPreview').classList.remove('hidden');toast('عکس پس‌زمینه انتخاب شد؛ ذخیره تنظیمات را بزن.');}}catch(err){toast(err.message);e.target.value='';}});
+$('saveSettings').addEventListener('click',()=>{data.settings.title=$('settingTitle').value.trim()||'Golden Pearl';data.settings.subtitle=$('settingSubtitle').value.trim();data.settings.skin=$('settingSkin').value;data.settings.footer=$('settingFooter').value.trim();saveData();applySettings();toast('تنظیمات ذخیره شد.');});
+$('clearBg').addEventListener('click',()=>{data.settings.backgroundImage='';$('settingBg').value='';$('bgPreview').src='';$('bgPreview').classList.add('hidden');saveData();applySettings();toast('عکس پس‌زمینه پاک شد.');});
+document.querySelectorAll('.tab').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===btn));['productsTab','appearanceTab','publishTab'].forEach(id=>$(id).classList.toggle('hidden',id!==btn.dataset.tab));}));
+function downloadBlob(blob,name){const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);}
+$('publishSite').addEventListener('click',()=>{
+ const payload={products:data.products,settings:data.settings};
+ // Avoid a literal closing script sequence inside the JSON seed.
+ const json=JSON.stringify(payload).replace(/</g,'\\u003c');
+ const clone=document.documentElement.cloneNode(true);
+ clone.querySelector('#gp-seed').textContent=json;
+ const html='<!doctype html>\n'+clone.outerHTML;
+ downloadBlob(new Blob([html],{type:'text/html;charset=utf-8'}),'GoldenPearl_Public.html');
+ toast('نسخه عمومی دانلود شد؛ آن را روی میزبان منتشر کن.');
+});
+$('backupData').addEventListener('click',()=>downloadBlob(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),'GoldenPearl_Backup.json'));
+$('restoreData').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const obj=JSON.parse(await file.text());if(!Array.isArray(obj.products)||!obj.settings)throw new Error('ساختار فایل پشتیبان درست نیست.');data=obj;saveData();applySettings();renderAdmin();renderCatalog();loadSettingsForm();toast('پشتیبان بازیابی شد.');}catch(err){toast(err.message||'خواندن فایل ممکن نشد.');}e.target.value='';});
+applySettings();renderCatalog();
+</script>
+</body>
+</html>
